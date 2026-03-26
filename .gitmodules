@@ -5,3 +5,15 @@
 [submodule "services/broker-service"]
     path = services/broker-service
     url = git@github.com:luisforni/broker-service.git
+
+[submodule "services/spark-streaming"]
+    path = services/spark-streaming
+    url = git@github.com:luisforni/spark-streaming.git
+
+[submodule "services/api-service"]
+    path = services/api-service
+    url = git@github.com:luisforni/api-service.git
+
+[submodule "services/streamlit-dashboard"]
+    path = services/streamlit-dashboard
+    url = git@github.com:luisforni/streamlit-dashboard.git
