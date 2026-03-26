@@ -1,0 +1,7 @@
+[submodule "services/sensor-service"]
+    path = services/sensor-service
+    url = git@github.com:luisforni/sensor-service.git
+
+[submodule "services/broker-service"]
+    path = services/broker-service
+    url = git@github.com:luisforni/broker-service.git

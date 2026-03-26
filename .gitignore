@@ -1,0 +1,93 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -----------------------------
+# Spark / Hadoop
+# -----------------------------
+# Spark checkpoints & metadata
+checkpoint/
+chk/
+checkpoints/
+metastore_db/
+derby.log
+
+# Spark temporary files
+spark-warehouse/
+*.crc
+*.snappy
+*.parquet.crc
+
+# -----------------------------
+# Data files
+# -----------------------------
+data/
+datasets/
+*.parquet
+*.csv
+*.json
+
+# -----------------------------
+# Docker
+# -----------------------------
+docker/*.env
+docker/configs/*.env
+docker/configs/*.yaml
+docker/configs/*.yml
+
+# Docker build artifacts
+**/Dockerfile~
+**/docker-compose.override.yml
+
+# -----------------------------
+# Node / Streamlit (cache)
+# -----------------------------
+.streamlit/
+frontend/node_modules/
+npm-debug.log
+
+# -----------------------------
+# OS / Editor files
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# -----------------------------
+# Git submodules
+# -----------------------------
+# Ignore content inside submodule folders
+services/*/*
+!services/**/.git
+
+# -----------------------------
+# VSCode / IDEs
+# -----------------------------
+.vscode/
+.idea/
+*.iml
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.bak
+*.tmp
